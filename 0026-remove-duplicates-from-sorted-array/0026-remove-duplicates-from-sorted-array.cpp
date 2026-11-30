@@ -17,10 +17,10 @@ public:
         //     index++;
         // }
 
-        // OPTIMAL SOLUTION - 2 pointer
+        // OPTIMAL SOLUTION - 2 pointer TC->O(N),SC->O(1)
         int n = nums.size();
         int j = 0;
-        for (int i = 1; i < n; i++) {
+        for (int i = 1; i < n; i++) { 
             if (nums[j] != nums[i]) {
 
                 nums[j + 1] = nums[i];
