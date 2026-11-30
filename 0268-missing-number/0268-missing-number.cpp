@@ -6,20 +6,20 @@ public:
         int result;
 
         for (int i = 0; i <= n; i++) {
-        bool found = false;
+            bool found = false;
 
             for (int j = 0; j < n; j++) {
 
                 if (nums[j] == i) {
-                    found=true;
+                    found = true;
                     break;
-                
                 }
             }
-            if(found==false){
-                result=i;
+            if (found == false) {
+                // result=i;
+                return i;
             }
         }
-        return result;
+        return -1;
     }
 };
