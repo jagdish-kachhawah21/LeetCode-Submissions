@@ -12,6 +12,7 @@ I use it as a personal notebook for revising problems, understanding different a
 |  |
 | ------- |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/jagdish-kachhawah21/LeetCode-Submissions/tree/master/0026-remove-duplicates-from-sorted-array) |
+| [0169-majority-element](https://github.com/jagdish-kachhawah21/LeetCode-Submissions/tree/master/0169-majority-element) |
 | [0268-missing-number](https://github.com/jagdish-kachhawah21/LeetCode-Submissions/tree/master/0268-missing-number) |
 | [0283-move-zeroes](https://github.com/jagdish-kachhawah21/LeetCode-Submissions/tree/master/0283-move-zeroes) |
 ## Two Pointers
@@ -22,6 +23,7 @@ I use it as a personal notebook for revising problems, understanding different a
 ## Hash Table
 |  |
 | ------- |
+| [0169-majority-element](https://github.com/jagdish-kachhawah21/LeetCode-Submissions/tree/master/0169-majority-element) |
 | [0268-missing-number](https://github.com/jagdish-kachhawah21/LeetCode-Submissions/tree/master/0268-missing-number) |
 ## Math
 |  |
@@ -38,5 +40,18 @@ I use it as a personal notebook for revising problems, understanding different a
 ## Sorting
 |  |
 | ------- |
+| [0169-majority-element](https://github.com/jagdish-kachhawah21/LeetCode-Submissions/tree/master/0169-majority-element) |
 | [0268-missing-number](https://github.com/jagdish-kachhawah21/LeetCode-Submissions/tree/master/0268-missing-number) |
+## Divide and Conquer
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/jagdish-kachhawah21/LeetCode-Submissions/tree/master/0169-majority-element) |
+## Counting
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/jagdish-kachhawah21/LeetCode-Submissions/tree/master/0169-majority-element) |
+## Boyer–Moore Majority Vote Algorithm
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/jagdish-kachhawah21/LeetCode-Submissions/tree/master/0169-majority-element) |
 <!---LeetCode Topics End-->
