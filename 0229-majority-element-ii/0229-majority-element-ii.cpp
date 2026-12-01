@@ -1,6 +1,8 @@
 class Solution {
 public:
     vector<int> majorityElement(vector<int>& nums) {
+                // Boyer–Moore Majority Vote Algorithm
+
         int n = nums.size();
 
         vector<int> result;
