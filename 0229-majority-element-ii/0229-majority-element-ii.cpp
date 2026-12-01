@@ -8,13 +8,13 @@ public:
         int count1 = 0;
         int count2 = 0;
 
-        int candidate1;
-        int candidate2;
+        int candidate1 = 0;
+        int candidate2 = 0;
 
         for (int i = 0; i < n; i++) {
-            if (nums[i] == candidate1) {
+            if (count1 > 0 && nums[i] == candidate1) {
                 count1++;
-            } else if (nums[i] == candidate2) {
+            } else if (count2 > 0 && nums[i] == candidate2) {
                 count2++;
             } else if (count1 == 0) {
                 candidate1 = nums[i];
