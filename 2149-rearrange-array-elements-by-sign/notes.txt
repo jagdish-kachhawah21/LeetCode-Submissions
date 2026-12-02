@@ -1,0 +1,371 @@
+# **LeetCode 2149 – Rearrange Array Elements by Sign**
+
+**Striver's A2Z DSA – Video Explanation Notes**
+
+These notes cover both approaches explained in the video, including the logic, index patterns, code, and time and space complexity.
+
+## **1. Problem statement**
+
+You are given an array containing an equal number of positive and negative integers.
+
+Rearrange the array so that:
+
+- Positive and negative numbers appear alternately.
+- The first element must be positive.
+- The second element must be negative.
+- The relative order of positive elements must remain unchanged.
+- The relative order of negative elements must remain unchanged.
+
+**Important constraints:**
+
+- The array length `n` is always even.
+- There are exactly `n/2` positive and `n/2` negative elements.
+- The array does not contain zero.
+
+### **Example**
+
+```
+Input:  [3, 1, -2, -5, 2, -4]
+
+Output: [3, -2, 1, -5, 2, -4]
+```
+
+Notice that the order of positive numbers (`3, 1, 2`) and negative numbers (`-2, -5, -4`) is preserved.
+
+## **2. Brute Force Approach – Using Two Arrays**
+
+Better for understanding
+
+**Idea:** Separate positive and negative numbers into two different arrays, then combine them alternately.
+
+### **Step 1: Create two arrays**
+
+```
+vector<int> pos;
+vector<int> neg;
+```
+
+### **Step 2: Traverse the original array**
+
+- If the element is positive, insert it into `pos`.
+- If the element is negative, insert it into `neg`.
+
+```
+for (int i = 0; i < n; i++) {
+    if (nums[i] > 0) {
+        pos.push_back(nums[i]);
+    } else {
+        neg.push_back(nums[i]);
+    }
+}
+```
+
+After this iteration:
+
+```
+Original:  [3, 1, -2, -5, 2, -4]
+
+Positive:  [3, 1, 2]
+Negative:  [-2, -5, -4]
+```
+
+### **Step 3: Insert elements alternately**
+
+Use a loop to place positive and negative elements into the answer.
+
+```
+for (int i = 0; i < n/2; i++) {
+    result.push_back(pos[i]);
+    result.push_back(neg[i]);
+}
+```
+
+Final result:
+
+```
+[3, -2, 1, -5, 2, -4]
+```
+
+### **Complexity**
+
+| Complexity | Value | Reason                                     |
+| ---------- | ----- | ------------------------------------------ |
+| Time       | O(n)  | One traversal to separate + one to combine |
+| Space      | O(n)  | Two additional arrays and the result       |
+
+*Note:* Your commented implementation clears and reuses `nums` instead of creating a separate result array. That is also valid for this problem.
+
+## **3. Optimal Approach – Using Index Positions**
+
+One-pass approach
+
+This is the approach used in the video and in your submitted code.
+
+### **Main observation**
+
+Look at the indexes where positive and negative elements need to be placed.
+
+**Index pattern**
+
+## **0**
+
+Positive
+
+## **1**
+
+Negative
+
+## **2**
+
+Positive
+
+## **3**
+
+Negative
+
+## **4**
+
+Positive
+
+## **5**
+
+Negative
+
+Even indexes → Positive numbers
+
+Odd indexes → Negative numbers
+
+Instead of storing positive and negative numbers separately, directly place each number at its correct position in a new array.
+
+### **Step 1: Create the answer array**
+
+```
+vector<int> result(n, 0);
+```
+
+This creates an array of size `n`, initialized with zeros.
+
+### **Step 2: Initialize two indexes**
+
+```
+int posIndex = 0;
+int negIndex = 1;
+```
+
+- `posIndex = 0`: first available even index.
+- `negIndex = 1`: first available odd index.
+
+### **Step 3: Traverse the original array**
+
+```
+for (int i = 0; i < n; i++) {
+    if (nums[i] < 0) {
+        result[negIndex] = nums[i];
+        negIndex += 2;
+    } else {
+        result[posIndex] = nums[i];
+        posIndex += 2;
+    }
+}
+```
+
+**Why increment by 2?**
+
+Because the next available position for a positive number is the next even index, and for a negative number it is the next odd index.
+
+### **4. Dry Run of the Optimal Approach**
+
+Input:
+
+```
+nums = [3, 1, -2, -5, 2, -4]
+```
+
+Initially:
+
+```
+result = [0, 0, 0, 0, 0, 0]
+posIndex = 0
+negIndex = 1
+```
+
+Let's trace each iteration:
+
+| i | nums[i] | Condition | Position updated | Next index   |
+| - | ------- | --------- | ---------------- | ------------ |
+| 0 | 3       | Positive  | result[0] = 3    | posIndex = 2 |
+| 1 | 1       | Positive  | result[2] = 1    | posIndex = 4 |
+| 2 | -2      | Negative  | result[1] = -2   | negIndex = 3 |
+| 3 | -5      | Negative  | result[3] = -5   | negIndex = 5 |
+| 4 | 2       | Positive  | result[4] = 2    | posIndex = 6 |
+| 5 | -4      | Negative  | result[5] = -4   | negIndex = 7 |
+
+**Final result**
+
+# **3**
+
+Index 0
+
+# **-2**
+
+Index 1
+
+# **1**
+
+Index 2
+
+# **-5**
+
+Index 3
+
+# **2**
+
+Index 4
+
+# **-4**
+
+Index 5
+
+### **5. Complete optimal code**
+
+This is your implementation, with comments added for revision.
+
+```
+class Solution {
+public:
+    vector<int> rearrangeArray(vector<int>& nums) {
+
+        int n = nums.size();
+
+        // Create answer array
+        vector<int> result(n, 0);
+
+        // Starting positions
+        int posIndex = 0;
+        int negIndex = 1;
+
+        // Traverse original array
+        for (int i = 0; i < n; i++) {
+
+            if (nums[i] < 0) {
+                result[negIndex] = nums[i];
+                negIndex += 2;
+            }
+            else {
+                result[posIndex] = nums[i];
+                posIndex += 2;
+            }
+        }
+
+        return result;
+    }
+};
+```
+
+### **Complexity analysis**
+
+| Complexity      | Value | Explanation                     |
+| --------------- | ----- | ------------------------------- |
+| Time            | O(n)  | Only one traversal of the input |
+| Auxiliary space | O(n)  | New result array of size n      |
+
+The result array is required as output, but it still counts as extra space in the usual complexity analysis.
+
+## **6. Variety 2 – What if positive and negative counts are unequal?**
+
+The video also discusses a follow-up version where the number of positive and negative elements may differ.
+
+For example:
+
+```
+nums = [1, 2, -4, -5, 3, 4]
+```
+
+Here:
+
+- Positive numbers = 4
+- Negative numbers = 2
+
+The expected rearrangement is:
+
+```
+[1, -4, 2, -5, 3, 4]
+```
+
+Notice that after alternating as long as possible, the remaining positive numbers are placed at the end.
+
+### **Why can't we use the previous optimal approach?**
+
+The previous approach assumes:
+
+- Equal positive and negative counts.
+- Every even index will receive a positive.
+- Every odd index will receive a negative.
+
+When counts are unequal, this assumption no longer works.
+
+### **Approach: Fall back to brute force**
+
+The video suggests using two separate arrays again:
+
+```
+vector<int> pos;
+vector<int> neg;
+```
+
+**Step 1:** Store positive and negative elements separately, maintaining their original order.
+
+**Step 2:** Alternate elements until the smaller array is exhausted.
+
+```
+int i = 0;
+
+while (i < min(pos.size(), neg.size())) {
+    result.push_back(pos[i]);
+    result.push_back(neg[i]);
+    i++;
+}
+```
+
+**Step 3:** Append whichever elements remain.
+
+If positives are greater:
+
+```
+while (i < pos.size()) {
+    result.push_back(pos[i]);
+    i++;
+}
+```
+
+If negatives are greater, append the remaining negative elements instead.
+
+### **Complexity**
+
+- Time: O(n)
+- Auxiliary space: O(n)
+
+The approach is still linear, but requires additional storage.
+
+## **7. Quick revision sheet**
+
+| Topic                   | Key point                                    |
+| ----------------------- | -------------------------------------------- |
+| Problem                 | Rearrange elements by sign                   |
+| Brute force             | Separate positive and negative arrays        |
+| Optimal approach        | Use even and odd index pointers              |
+| Positive index          | Starts at 0, increments by 2                 |
+| Negative index          | Starts at 1, increments by 2                 |
+| Order preservation      | Traverse original array from left to right   |
+| Equal counts            | Use index-based approach                     |
+| Unequal counts          | Separate arrays, alternate, append leftovers |
+| Optimal time            | O(n)                                         |
+| Optimal auxiliary space | O(n)                                         |
+
+## **8. Important things to remember**
+
+1. `posIndex` and `negIndex` are not element counters. They represent the next available positions in the answer array.
+2. Incrementing by 2 maintains the alternating pattern.
+3. Traversing from left to right preserves relative order.
+4. Always read the constraints carefully. Equal counts and unequal counts require different approaches.
+
