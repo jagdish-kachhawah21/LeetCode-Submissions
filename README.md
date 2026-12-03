@@ -12,6 +12,7 @@ I use it as a personal notebook for revising problems, understanding different a
 |  |
 | ------- |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/jagdish-kachhawah21/LeetCode-Submissions/tree/master/0026-remove-duplicates-from-sorted-array) |
+| [0054-spiral-matrix](https://github.com/jagdish-kachhawah21/LeetCode-Submissions/tree/master/0054-spiral-matrix) |
 | [0169-majority-element](https://github.com/jagdish-kachhawah21/LeetCode-Submissions/tree/master/0169-majority-element) |
 | [0229-majority-element-ii](https://github.com/jagdish-kachhawah21/LeetCode-Submissions/tree/master/0229-majority-element-ii) |
 | [0268-missing-number](https://github.com/jagdish-kachhawah21/LeetCode-Submissions/tree/master/0268-missing-number) |
@@ -64,5 +65,10 @@ I use it as a personal notebook for revising problems, understanding different a
 ## Simulation
 |  |
 | ------- |
+| [0054-spiral-matrix](https://github.com/jagdish-kachhawah21/LeetCode-Submissions/tree/master/0054-spiral-matrix) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/jagdish-kachhawah21/LeetCode-Submissions/tree/master/2149-rearrange-array-elements-by-sign) |
+## Matrix
+|  |
+| ------- |
+| [0054-spiral-matrix](https://github.com/jagdish-kachhawah21/LeetCode-Submissions/tree/master/0054-spiral-matrix) |
 <!---LeetCode Topics End-->
