@@ -14,6 +14,7 @@ I use it as a personal notebook for revising problems, understanding different a
 | [0026-remove-duplicates-from-sorted-array](https://github.com/jagdish-kachhawah21/LeetCode-Submissions/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0054-spiral-matrix](https://github.com/jagdish-kachhawah21/LeetCode-Submissions/tree/master/0054-spiral-matrix) |
 | [0118-pascals-triangle](https://github.com/jagdish-kachhawah21/LeetCode-Submissions/tree/master/0118-pascals-triangle) |
+| [0119-pascals-triangle-ii](https://github.com/jagdish-kachhawah21/LeetCode-Submissions/tree/master/0119-pascals-triangle-ii) |
 | [0169-majority-element](https://github.com/jagdish-kachhawah21/LeetCode-Submissions/tree/master/0169-majority-element) |
 | [0229-majority-element-ii](https://github.com/jagdish-kachhawah21/LeetCode-Submissions/tree/master/0229-majority-element-ii) |
 | [0268-missing-number](https://github.com/jagdish-kachhawah21/LeetCode-Submissions/tree/master/0268-missing-number) |
@@ -76,4 +77,5 @@ I use it as a personal notebook for revising problems, understanding different a
 |  |
 | ------- |
 | [0118-pascals-triangle](https://github.com/jagdish-kachhawah21/LeetCode-Submissions/tree/master/0118-pascals-triangle) |
+| [0119-pascals-triangle-ii](https://github.com/jagdish-kachhawah21/LeetCode-Submissions/tree/master/0119-pascals-triangle-ii) |
 <!---LeetCode Topics End-->
