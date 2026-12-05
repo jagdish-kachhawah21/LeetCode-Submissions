@@ -26,6 +26,7 @@ I use it as a personal notebook for revising problems, understanding different a
 | [0026-remove-duplicates-from-sorted-array](https://github.com/jagdish-kachhawah21/LeetCode-Submissions/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0283-move-zeroes](https://github.com/jagdish-kachhawah21/LeetCode-Submissions/tree/master/0283-move-zeroes) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/jagdish-kachhawah21/LeetCode-Submissions/tree/master/2149-rearrange-array-elements-by-sign) |
+| [3884-first-matching-character-from-both-ends](https://github.com/jagdish-kachhawah21/LeetCode-Submissions/tree/master/3884-first-matching-character-from-both-ends) |
 ## Hash Table
 |  |
 | ------- |
@@ -78,4 +79,8 @@ I use it as a personal notebook for revising problems, understanding different a
 | ------- |
 | [0118-pascals-triangle](https://github.com/jagdish-kachhawah21/LeetCode-Submissions/tree/master/0118-pascals-triangle) |
 | [0119-pascals-triangle-ii](https://github.com/jagdish-kachhawah21/LeetCode-Submissions/tree/master/0119-pascals-triangle-ii) |
+## String
+|  |
+| ------- |
+| [3884-first-matching-character-from-both-ends](https://github.com/jagdish-kachhawah21/LeetCode-Submissions/tree/master/3884-first-matching-character-from-both-ends) |
 <!---LeetCode Topics End-->
