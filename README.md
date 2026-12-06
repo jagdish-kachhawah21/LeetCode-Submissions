@@ -12,6 +12,7 @@ I use it as a personal notebook for revising problems, understanding different a
 |  |
 | ------- |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/jagdish-kachhawah21/LeetCode-Submissions/tree/master/0026-remove-duplicates-from-sorted-array) |
+| [0048-rotate-image](https://github.com/jagdish-kachhawah21/LeetCode-Submissions/tree/master/0048-rotate-image) |
 | [0054-spiral-matrix](https://github.com/jagdish-kachhawah21/LeetCode-Submissions/tree/master/0054-spiral-matrix) |
 | [0118-pascals-triangle](https://github.com/jagdish-kachhawah21/LeetCode-Submissions/tree/master/0118-pascals-triangle) |
 | [0119-pascals-triangle-ii](https://github.com/jagdish-kachhawah21/LeetCode-Submissions/tree/master/0119-pascals-triangle-ii) |
@@ -36,6 +37,7 @@ I use it as a personal notebook for revising problems, understanding different a
 ## Math
 |  |
 | ------- |
+| [0048-rotate-image](https://github.com/jagdish-kachhawah21/LeetCode-Submissions/tree/master/0048-rotate-image) |
 | [0268-missing-number](https://github.com/jagdish-kachhawah21/LeetCode-Submissions/tree/master/0268-missing-number) |
 ## Binary Search
 |  |
@@ -73,6 +75,7 @@ I use it as a personal notebook for revising problems, understanding different a
 ## Matrix
 |  |
 | ------- |
+| [0048-rotate-image](https://github.com/jagdish-kachhawah21/LeetCode-Submissions/tree/master/0048-rotate-image) |
 | [0054-spiral-matrix](https://github.com/jagdish-kachhawah21/LeetCode-Submissions/tree/master/0054-spiral-matrix) |
 ## Dynamic Programming
 |  |
