@@ -12,6 +12,7 @@ I use it as a personal notebook for revising problems, understanding different a
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/jagdish-kachhawah21/LeetCode-Submissions/tree/master/0001-two-sum) |
+| [0015-3sum](https://github.com/jagdish-kachhawah21/LeetCode-Submissions/tree/master/0015-3sum) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/jagdish-kachhawah21/LeetCode-Submissions/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0048-rotate-image](https://github.com/jagdish-kachhawah21/LeetCode-Submissions/tree/master/0048-rotate-image) |
 | [0054-spiral-matrix](https://github.com/jagdish-kachhawah21/LeetCode-Submissions/tree/master/0054-spiral-matrix) |
@@ -26,6 +27,7 @@ I use it as a personal notebook for revising problems, understanding different a
 ## Two Pointers
 |  |
 | ------- |
+| [0015-3sum](https://github.com/jagdish-kachhawah21/LeetCode-Submissions/tree/master/0015-3sum) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/jagdish-kachhawah21/LeetCode-Submissions/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0283-move-zeroes](https://github.com/jagdish-kachhawah21/LeetCode-Submissions/tree/master/0283-move-zeroes) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/jagdish-kachhawah21/LeetCode-Submissions/tree/master/2149-rearrange-array-elements-by-sign) |
@@ -54,6 +56,7 @@ I use it as a personal notebook for revising problems, understanding different a
 ## Sorting
 |  |
 | ------- |
+| [0015-3sum](https://github.com/jagdish-kachhawah21/LeetCode-Submissions/tree/master/0015-3sum) |
 | [0169-majority-element](https://github.com/jagdish-kachhawah21/LeetCode-Submissions/tree/master/0169-majority-element) |
 | [0229-majority-element-ii](https://github.com/jagdish-kachhawah21/LeetCode-Submissions/tree/master/0229-majority-element-ii) |
 | [0268-missing-number](https://github.com/jagdish-kachhawah21/LeetCode-Submissions/tree/master/0268-missing-number) |
