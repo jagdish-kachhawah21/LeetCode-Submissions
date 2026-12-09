@@ -31,7 +31,8 @@ public:
         // - unordered_map → O(1) average lookup, O(N) worst-case lookup.
         // map<int, int> → Ordered Map.
         // unordered_map<int, int> → Unordered Map.
-        unordered_map<int, int> mpp;
+        unordered_map<int, int>
+            mpp; // use afterward unordered as it is overall best O(1) instead of just map i.e ordered
         for (int i = 0; i < n; i++) {
             int a = nums[i];
             int moreNeeded = target - a;
