@@ -1,6 +1,74 @@
 class Solution {
 public:
     vector<vector<int>> threeSum(vector<int>& nums) {
+
+        // -------------- GPT SET APPROACH -------------
+        // vector<vector<int>> ans;
+        // int n = nums.size();
+
+        // // Store unique triplets
+        // set<vector<int>> uniqueTriplets;
+
+        // for (int i = 0; i < n; i++) {
+
+        //     unordered_set<int> mpp;
+
+        //     for (int j = i + 1; j < n; j++) {
+
+        //         int x = nums[i];
+        //         int y = nums[j];
+
+        //         int z = 0 - (x + y);
+
+        //         // Check whether required third element exists
+        //         if (mpp.find(z) != mpp.end()) {
+
+        //             // Sort only the triplet, NOT the input array
+        //             vector<int> temp = {x, y, z};
+        //             sort(temp.begin(), temp.end());
+
+        //             uniqueTriplets.insert(temp);
+        //         }
+
+        //         // Store current element
+        //         mpp.insert(y);
+        //     }
+        // }
+
+        // // Convert set of unique triplets into answer
+        // for (auto triplet : uniqueTriplets) {
+        //     ans.push_back(triplet);
+        // }
+
+        // return ans;
+
+        // ----------My Solution With HashMap --------
+        // vector<vector<int>> ans;
+        // int n = nums.size();
+        // int target = 0;
+        // unordered_map<int, int> mpp;
+        // for (int i = 0; i < n; i++) {
+        //     int x = nums[i];
+        //     if (mpp.find(x) != mpp.end()) {
+        //         continue;
+        //     }
+            
+        //     int newTarget = target - x;
+        //     for (int j = 0; j < n; j++) {
+        //         if (i == j) {
+        //             continue;
+        //         }
+        //         int y = nums[j];
+        //         int z = newTarget - y; // z->moreNeeded
+        //         if (mpp.find(z) != mpp.end()) {
+        //             ans.push_back({x, y, z});
+        //         }
+        //         mpp[y] = j;
+        //     }
+        //     mpp[x] = i;
+        // }
+        // return ans;
+
         vector<vector<int>> ans;
         // int ansRindex = 0; // WRONG
         int n = nums.size();
